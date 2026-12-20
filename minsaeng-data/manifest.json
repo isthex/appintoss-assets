@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14",
- "total": 10877,
+ "updated": "2026-12-20",
+ "total": 10860,
  "regions": {
   "전국": {
    "slug": "nationwide",
@@ -10,12 +10,12 @@
   "서울": {
    "slug": "seoul",
    "file": "programs-seoul.json",
-   "count": 1004
+   "count": 1001
   },
   "부산": {
    "slug": "busan",
    "file": "programs-busan.json",
-   "count": 374
+   "count": 372
   },
   "대구": {
    "slug": "daegu",
@@ -25,7 +25,7 @@
   "인천": {
    "slug": "incheon",
    "file": "programs-incheon.json",
-   "count": 357
+   "count": 359
   },
   "광주": {
    "slug": "gwangju",
@@ -45,7 +45,7 @@
   "경기": {
    "slug": "gyeonggi",
    "file": "programs-gyeonggi.json",
-   "count": 1083
+   "count": 1073
   },
   "강원": {
    "slug": "gangwon",
@@ -65,17 +65,17 @@
   "전북": {
    "slug": "jeonbuk",
    "file": "programs-jeonbuk.json",
-   "count": 687
+   "count": 688
   },
   "경북": {
    "slug": "gyeongbuk",
    "file": "programs-gyeongbuk.json",
-   "count": 763
+   "count": 761
   },
   "경남": {
    "slug": "gyeongnam",
    "file": "programs-gyeongnam.json",
-   "count": 666
+   "count": 662
   },
   "세종": {
    "slug": "sejong",
@@ -90,7 +90,7 @@
   "전남": {
    "slug": "jeonnam",
    "file": "programs-jeonnam.json",
-   "count": 30
+   "count": 31
   }
  }
 }
